@@ -94,9 +94,9 @@ Please email your CV, transcripts, and a brief statement of research interests t
 
 **  Application closed (17 February 2027 ) / (CSC 22 January 2027)**
 
-**  Interview process (before end of March 2027) / (before March 2027)** 
+**  Interview process (before end of March 2027) / (CSC before March 2027)** 
 
-**  Application outcome (April 2027) / (Around March 2027) **
+**  Application outcome (April 2027) / (CSC Around March 2027) **
 
 
 # Chinese Students Specific Funding Opportunities (Cycling every year)
