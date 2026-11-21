@@ -88,19 +88,16 @@ Please email your CV, transcripts, and a brief statement of research interests t
 <!--   
   <!-- <img src="https://raw.githubusercontent.com/wincle626/wincle626.github.io/refs/heads/master/images/Screenshot_20251025_104720_Chrome.jpg" alt="project2" width="700"> -->
   
-<!-- 
 **Application Timeline:**
--->
 
-<!-- 
-**  ~~Application starts (November 2025)~~**
+**  Application starts (November 2026)**
 
-**  ~~Application closed (16 February 2026)~~**
+**  Application closed (17 February 2027 ) / (CSC 22 January 2027)**
 
-**  ~~Interview process (before 2nd March 2026)~~** 
+**  Interview process (before end of March 2027) / (before March 2027)** 
 
-**  ~~Application outcome (April 2026)~~**
--->
+**  Application outcome (April 2027) / (Around March 2027) **
+
 
 # Chinese Students Specific Funding Opportunities (Cycling every year)
 
