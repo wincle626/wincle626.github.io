@@ -105,7 +105,7 @@ Please email your CV, transcripts, and a brief statement of research interests t
 
 <img src="https://github.com/wincle626/wincle626.github.io/blob/master/images/breaking-news-concept-loud-speaker-with-explosion-effect-3d-mobile-application-icon-with-notification-vector.jpg?raw=true" alt="news" width="50"/> [**国家建设高水平大学公派研究生项目**](https://belfast.china-consulate.gov.cn/jlhz/jysw_142282/202601/t20260106_11806857.htm)
 
-<img src="https://github.com/wincle626/wincle626.github.io/blob/master/images/breaking-news-concept-loud-speaker-with-explosion-effect-3d-mobile-application-icon-with-notification-vector.jpg?raw=true" alt="news" width="50"/> [**Queen’s University/CSC PhD Scholarships**](https://www.qub.ac.uk/Study/funding-scholarships/Non-facultydepartments/international-office/QueensUniversityChinaScholarshipCouncilPhDScholarships.html)
+<img src="https://github.com/wincle626/wincle626.github.io/blob/master/images/breaking-news-concept-loud-speaker-with-explosion-effect-3d-mobile-application-icon-with-notification-vector.jpg?raw=true" alt="news" width="50"/> [**Queen’s University/CSC PhD Scholarships**](https://www.qub.ac.uk/Study/international-students/international-scholarships/terms-and-conditions/qub-csc-phd-scholarships-2027/?googsrc=ai-uk)
 
 # Other funding opportunities
 
