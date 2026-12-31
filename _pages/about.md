@@ -99,7 +99,7 @@ Please email your CV, transcripts, and a brief statement of research interests t
 **  Application outcome (April 2027) / (CSC Around March 2027) **
 
 
-# Chinese Students Specific Funding Opportunities (Cycling every year)
+# Chinese Students Specific Funding Opportunities (recur annually)
 
 **Opened around mid-November, closed by mid-January of the next year**
 
