@@ -68,7 +68,7 @@ The vision of **Reconfigurable and Intelligent Systems @ Queen's University Belf
 
 # Openning Positions
 
-Accepting Outstanding candidates for [**PhD**](https://www.qub.ac.uk/Study/postgraduate/research-degrees) all year round in topics of [**Approximate Computing**](https://en.wikipedia.org/wiki/Approximate_computing):  
+Accepting Outstanding candidates for [**PhD**](https://www.qub.ac.uk/Study/postgraduate/research-degrees) all year round in topics of [**Approximate Computing**](https://en.wikipedia.org/wiki/Approximate_computing), [**Unconventional Computer Architecture**](https://en.wikipedia.org/wiki/Unconventional_computing), [**Artificial Intelligence**](https://en.wikipedia.org/wiki/Artificial_intelligence)  and [**Electronic Design Automation (EDA)**](https://en.wikipedia.org/wiki/Electronic_design_automation):  
 
 * [**Efficient & Resilient ML/AI Accelerators**](https://www.qub.ac.uk/courses/postgraduate-research/phd-opportunities/efficient-and-trustworthy-neurosymbolic-computing-accelerator.html)
 * [**AI-Assisted Electronic Design Automations**](https://www.qub.ac.uk/courses/postgraduate-research/phd-opportunities/aiassisted-physical-ai-design.html)
